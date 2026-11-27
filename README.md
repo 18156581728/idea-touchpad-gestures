@@ -33,7 +33,7 @@ IDE screenshot.
 #### 1-minute install
 
 1. Download `idea-touchpad-gestures-0.2.1.zip` from
-   [GitHub Releases](https://github.com/18156581728/idea-touchpad-gestures/releases/latest).
+   [GitHub Releases](https://github.com/18156581728/idea-touchpad-gestures/releases/tag/v0.2.1).
 2. In IntelliJ IDEA, open **Settings | Plugins**.
 3. Open the gear menu and choose **Install Plugin from Disk**.
 4. Select the ZIP and restart IntelliJ IDEA.
@@ -259,7 +259,7 @@ Licensed under the [MIT License](LICENSE).
 
 #### 一分钟安装
 
-1. 从 [GitHub Releases](https://github.com/18156581728/idea-touchpad-gestures/releases/latest)
+1. 从 [GitHub Releases](https://github.com/18156581728/idea-touchpad-gestures/releases/tag/v0.2.1)
    下载 `idea-touchpad-gestures-0.2.1.zip`。
 2. 在 IntelliJ IDEA 中打开 **Settings | Plugins**。
 3. 点击齿轮菜单，选择 **Install Plugin from Disk**。
