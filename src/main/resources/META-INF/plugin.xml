@@ -1,0 +1,51 @@
+<idea-plugin require-restart="true">
+  <id>dev.ideatouchpad.windows</id>
+  <name>Touchpad Gestures for Windows</name>
+  <vendor>Touchpad Gestures Project</vendor>
+
+  <description><![CDATA[
+    Maps Windows Precision Touchpad gestures to IntelliJ IDEA actions.
+  ]]></description>
+
+  <idea-version since-build="263.7307" until-build="263.*"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <resource-bundle>messages.TouchpadGesturesBundle</resource-bundle>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <applicationService
+        serviceImplementation="dev.ideatouchpad.settings.TouchpadSettingsService"/>
+    <applicationService
+        serviceImplementation="dev.ideatouchpad.app.ActionDispatcher"/>
+    <applicationService
+        serviceImplementation="dev.ideatouchpad.app.TouchpadService"/>
+    <applicationService
+        serviceImplementation="dev.ideatouchpad.app.TouchpadOnboardingService"/>
+
+    <applicationConfigurable
+        parentId="tools"
+        instance="dev.ideatouchpad.settings.TouchpadConfigurable"
+        id="dev.ideatouchpad.settings"
+        displayName="Touchpad Gestures"/>
+
+    <postStartupActivity
+        implementation="dev.ideatouchpad.app.TouchpadStartupActivity"/>
+
+    <notificationGroup
+        id="Touchpad Gestures"
+        displayType="BALLOON"
+        isLogByDefault="true"/>
+  </extensions>
+
+  <actions>
+    <action
+        id="TouchpadGestures.Toggle"
+        class="dev.ideatouchpad.app.ToggleTouchpadGesturesAction"
+        text="Pause Touchpad Gestures"
+        description="Temporarily pause or resume Windows touchpad gesture handling">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+    </action>
+  </actions>
+</idea-plugin>
+

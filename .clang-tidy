@@ -1,0 +1,11 @@
+---
+Checks: >
+  bugprone-*,
+  performance-*,
+  clang-analyzer-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape
+WarningsAsErrors: ""
+HeaderFilterRegex: "(native/(src|include))/.*"
+FormatStyle: file
+

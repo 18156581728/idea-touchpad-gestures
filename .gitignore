@@ -1,0 +1,25 @@
+.gradle/
+.idea/
+.intellijPlatform/
+.kotlin/
+.toolchains/
+build/
+*/build/
+out/
+verification-*/
+local.properties
+*.iml
+*.log
+*.zip
+*.tpg
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.exp
+*.lib
+cmake-build-*/
+
+# The verified Windows runtime is part of the source distribution.
+!src/main/resources/native/win-x64/touchpad_bridge.dll
+

@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a gesture, installation, or compatibility problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, personal file paths, project source, full IDE
+        configuration directories, or unredacted logs.
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      placeholder: "0.2.1"
+    validations:
+      required: true
+
+  - type: input
+    id: ide-version
+    attributes:
+      label: IntelliJ IDEA version and build
+      placeholder: "2026.3.0.1, Build 263.7307.353"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2, x64"
+    validations:
+      required: true
+
+  - type: input
+    id: touchpad
+    attributes:
+      label: Touchpad vendor or model
+      description: Do not provide a serial number or device instance path.
+      placeholder: "Synaptics Precision Touchpad"
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Touchpad Gestures status
+      options:
+        - Running
+        - Disabled
+        - Failed
+        - Not visible
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Install ...
+        2. Configure ...
+        3. Swipe ...
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostics
+      description: Remove personal paths, source code, and unrelated log content.
